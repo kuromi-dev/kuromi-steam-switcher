@@ -1,10 +1,10 @@
-# Kuromi Steam Switcher v1.2 🖤
+# Kuromi Steam Switcher v1.3 🖤
 
-## 🐛 Bugfix v1.2 / Bug fix v1.2
+## 🐛 Bugfix v1.3 / Bug fix v1.3
 
-**Deutsch:** CPU-Last nach dem Spielstart repariert – praktisch 0 CPU im Hintergrund, keine Ruckler mehr. Bitte nur v1.2 verwenden.
+**Deutsch:** Minimieren geht jetzt in die Taskleiste statt ins Tray. Beim Schließen über X gibt es zusätzlich die Option „In Taskleiste minimieren“. Bitte nur v1.3 verwenden.
 
-**English:** CPU load after starting a game fixed – practically 0 CPU in the background, no more stuttering. Please use v1.2 only.
+**English:** Minimizing now goes to the taskbar instead of the tray. Closing via X now also offers “Minimize to taskbar”. Please use v1.3 only.
 
 
 ![Vorschau / Preview](kuromi-steam-switcher-vorschau.png)
@@ -36,7 +36,7 @@ Genau dafür gibt es den **Kuromi Steam Switcher**. Er macht aus dem umständlic
 - **Online oder offline, ein Klick:** Oben steht „Steam ist Online“ (grün) oder „Steam ist Offline“ (rot) – ein Klick darauf wechselt den Modus sauber über einen Steam-Neustart. Keine Mausübernahme, keine Blindklicks ins Menü, nichts klickt versehentlich auf „Abmelden“.
 - **Einstellungen als eigenes Fenster:** Über das Zahnrad öffnest du Sprache (Deutsch/English, wechselt sofort), Backup, Accounts importieren und mehr. Die Versionsnummer steht ganz unten.
 - **Backup für den Ernstfall:** Sichere unsere Daten – und zusätzlich alle in Steam gespeicherten Accounts als eine Datei. Rechner neu aufgesetzt? Backup importieren, und alle Accounts sind wieder da, ohne Benutzernamen, Passwörter und Steam-Codes neu einzugeben. Mit Vorschau und Bestätigung, nichts wird ungefragt überschrieben.
-- **Du entscheidest beim Schließen:** X fragt instant im Fenster: komplett beenden, ins Tray minimieren oder abbrechen. Komplett beenden killt sofort Fenster, Tray und Prozess – kein Restprozess, kein Spuk. Nach Wechsel oder Spielen geht es automatisch ins Tray.
+- **Du entscheidest beim Schließen:** X fragt instant im Fenster: komplett beenden, ins Tray minimieren, in die Taskleiste minimieren oder abbrechen. Minimieren geht in die Taskleiste statt ins Tray. Komplett beenden killt sofort Fenster, Tray und Prozess – kein Restprozess, kein Spuk. Nach Wechsel oder Spielen geht es automatisch ins Tray.
 - **Portabel, eine Datei:** Kein Installer, keine Admin-Rechte. Neue Version einfach in denselben Ordner legen – Accounts und Einstellungen bleiben erhalten. Alles liegt lokal, nichts wird hochgeladen.
 - **Mit Liebe gemacht:** Dunkles Lila/Pink-Design, unser volles Kuromi-Logo überall, Impressum unten auf der Hauptseite – ein Klick, und du siehst alles zweisprachig.
 
@@ -46,7 +46,7 @@ Für alle, die mehrere Steam-Accounts haben – ob ein Spiel pro Account, Famili
 
 ### Download & Kontakt
 
-Download: [`kuromi-steam-switcher-v1.2.zip`](https://github.com/kuromi-dev/kuromi-steam-switcher/releases/download/v1.2/kuromi-steam-switcher-v1.2.zip) – entpacken, `Kuromi-Steam-Switcher.exe` starten, fertig.
+Download: [`kuromi-steam-switcher-v1.3.zip`](https://github.com/kuromi-dev/kuromi-steam-switcher/releases/download/v1.3/kuromi-steam-switcher-v1.3.zip) – entpacken, `Kuromi-Steam-Switcher.exe` starten, fertig.
 
 Fragen, Anregungen oder einfach nur Hallo sagen? **kuromi@mail.ch** · GitHub: https://github.com/kuromi-dev
 
@@ -74,7 +74,7 @@ That's exactly what the **Kuromi Steam Switcher** is for. It turns the tedious a
 - **Online or offline, one click:** At the top it says “Steam is Online” (green) or “Steam is Offline” (red) – one click switches the mode cleanly via a Steam restart. No mouse takeover, no blind clicks into menus, nothing ever clicks “Sign out” by accident.
 - **Settings in their own window:** The gear opens language (German/English, switches instantly), backup, account import and more. The version number is right at the bottom.
 - **Backup for the worst case:** Back up our data – plus all accounts saved in Steam as a single file. Reinstalled your PC? Import the backup and every account is back, without re-entering usernames, passwords and Steam codes. With preview and confirmation, nothing is overwritten without asking.
-- **You decide when closing:** X asks instantly inside the window: quit completely, minimize to tray, or cancel. Quit kills window, tray and process immediately – no leftover process, no ghost. After switching or playing, it goes to the tray automatically.
+- **You decide when closing:** X asks instantly inside the window: quit completely, minimize to tray, minimize to taskbar, or cancel. Minimizing goes to the taskbar instead of the tray. Quit kills window, tray and process immediately – no leftover process, no ghost. After switching or playing, it goes to the tray automatically.
 - **Portable, one file:** No installer, no admin rights. Just drop a new version into the same folder – accounts and settings are kept. Everything stays local, nothing is uploaded.
 - **Made with love:** Dark purple/pink design, our full Kuromi logo everywhere, legal notice at the bottom of the main page – one click and you see it all in both languages.
 
@@ -84,7 +84,7 @@ Anyone with multiple Steam accounts – whether it's one game per account, a fam
 
 ### Download & Contact
 
-Download: [`kuromi-steam-switcher-v1.2.zip`](https://github.com/kuromi-dev/kuromi-steam-switcher/releases/download/v1.2/kuromi-steam-switcher-v1.2.zip) – unzip, start `Kuromi-Steam-Switcher.exe`, done.
+Download: [`kuromi-steam-switcher-v1.3.zip`](https://github.com/kuromi-dev/kuromi-steam-switcher/releases/download/v1.3/kuromi-steam-switcher-v1.3.zip) – unzip, start `Kuromi-Steam-Switcher.exe`, done.
 
 Questions, suggestions, or just want to say hello? **kuromi@mail.ch** · GitHub: https://github.com/kuromi-dev
 
