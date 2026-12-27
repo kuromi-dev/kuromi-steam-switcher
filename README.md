@@ -5,6 +5,10 @@
 
 *Vorschau mit fiktiven Beispiel-Accounts – keine echten Account-Daten. / Preview with fictional example accounts – no real account data.*
 
+## Video / Video
+
+[Werbevideo ansehen / Watch the promo video](kuromi-steam-switcher-werbevideo.mp4)
+
 ## Deutsch
 
 **Viele Steam-Accounts, ein Klick – und du bist drin.**
