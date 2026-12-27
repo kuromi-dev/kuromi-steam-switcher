@@ -1,4 +1,10 @@
-# Kuromi Steam Switcher v1.1 🖤
+# Kuromi Steam Switcher v1.2 🖤
+
+## 🐛 Bugfix v1.2 / Bug fix v1.2
+
+**Deutsch:** CPU-Last nach dem Spielstart repariert – praktisch 0 CPU im Hintergrund, keine Ruckler mehr. Bitte nur v1.2 verwenden.
+
+**English:** CPU load after starting a game fixed – practically 0 CPU in the background, no more stuttering. Please use v1.2 only.
 
 
 ![Vorschau / Preview](kuromi-steam-switcher-vorschau.png)
@@ -40,7 +46,7 @@ Für alle, die mehrere Steam-Accounts haben – ob ein Spiel pro Account, Famili
 
 ### Download & Kontakt
 
-Download: `kuromi-steam-switcher-v1.1.zip` – entpacken, `Kuromi-Steam-Switcher.exe` starten, fertig.
+Download: [`kuromi-steam-switcher-v1.2.zip`](https://github.com/kuromi-dev/kuromi-steam-switcher/releases/download/v1.2/kuromi-steam-switcher-v1.2.zip) – entpacken, `Kuromi-Steam-Switcher.exe` starten, fertig.
 
 Fragen, Anregungen oder einfach nur Hallo sagen? **kuromi@mail.ch** · GitHub: https://github.com/kuromi-dev
 
@@ -78,7 +84,7 @@ Anyone with multiple Steam accounts – whether it's one game per account, a fam
 
 ### Download & Contact
 
-Download: `kuromi-steam-switcher-v1.1.zip` – unzip, start `Kuromi-Steam-Switcher.exe`, done.
+Download: [`kuromi-steam-switcher-v1.2.zip`](https://github.com/kuromi-dev/kuromi-steam-switcher/releases/download/v1.2/kuromi-steam-switcher-v1.2.zip) – unzip, start `Kuromi-Steam-Switcher.exe`, done.
 
 Questions, suggestions, or just want to say hello? **kuromi@mail.ch** · GitHub: https://github.com/kuromi-dev
 
