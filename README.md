@@ -7,7 +7,10 @@
 
 ## Video / Video
 
-[Werbevideo ansehen / Watch the promo video](kuromi-steam-switcher-werbevideo.mp4)
+
+https://github.com/user-attachments/assets/2bad3cd7-bf97-40ea-ae12-4d276eae801c
+
+
 
 ## Deutsch
 
